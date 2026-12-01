@@ -1,188 +1,185 @@
 {
-  "generated_at_utc": "2026-11-29T05:44:09Z",
+  "generated_at_utc": "2026-12-01T14:25:03Z",
   "query": "(all:\"large language model\" OR all:\"generative ai\")",
   "max_results": 12,
   "count": 12,
   "papers": [
     {
-      "id": "http://arxiv.org/abs/2611.34928v1",
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+      "id": "http://arxiv.org/abs/2611.41910v1",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
       "authors": [
-        "Lukas Aichberger",
-        "Adam Golinski",
-        "Arno Blaas",
-        "Arwen Bradley",
-        "Jacob Springer",
-        "Mehrdad Farajtabar",
-        "Michael Kirchhof",
-        "Sinead Williamson"
+        "Chenchen Jing",
+        "Hongli Guo",
+        "Huarong Jia",
+        "Tianwei Bai",
+        "Che Sun",
+        "Yang Liu",
+        "Chunhua Shen"
       ],
-      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alternative Reasoning Traces (DART), a trace-mining method that starts from a rejected trace, decomposes it into reasoning steps, and ranks them by position-weighted uncertainty. It then generates deliberately distinct alternative candidates for highly ranked steps using reference-answer guidance and a meta-thought before completing the resulting traces. On greedy-unsolved DeepMath-103K problems, DART recovers 37% more problems than MC sampling at a matched number of generated traces. Its estimated generation cost per recovered problem is nearly identical, while its cost per accepted trace is 30% lower. Post-training Llama-3.1-8B-Instruct on traces mined by DART achieves the highest point estimate in five of six evaluations across MATH-500 and AIME benchmarks. These results demonstrate that revisiting rejected traces with DART can expand problem coverage and provide effective post-training data.",
-      "published": "2026-11-25T18:59:11Z",
-      "updated": "2026-11-25T18:59:11Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34928v1"
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
+      "published": "2026-11-30T18:59:51Z",
+      "updated": "2026-11-30T18:59:51Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41910v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.34925v1",
-      "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
+      "id": "http://arxiv.org/abs/2611.41884v1",
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
       "authors": [
-        "Shuaijun Liu",
-        "Qifu Wen",
-        "Xingwei Chen",
-        "Xinwen Hu",
-        "Feiyang You",
-        "Sijia Chen",
-        "Ningxin Su"
+        "Nasma Chaoui",
+        "Richard Khoury"
       ],
-      "summary": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real data. We present OneOcean, a data-grounded simulation suite and benchmark built around a unified spatiotemporal ocean-environment product that harmonizes bathymetry with data-driven currents and tides, with optional pollution fields for cleanup-related evaluation. On top of this environment representation, OneOcean defines a task ladder spanning navigation and station-keeping under currents, waypoint and route following, depth-profile tracking, area scanning, pipeline inspection, and multi-agent coordination, including formation transit, fish protection and patrol (herding), and surface pollution localization, containment, and cleanup. The suite supports multi-agent settings with 2-10 vehicles. Our simulator supports three to six Degrees of Freedom (DoF) and produces standardized metrics and reproducible run manifests, enabling consistent aggregation across tasks, difficulties, and scaling settings. Experiments across dataset variants and scenes systematically stress planning and control under data-grounded disturbances and reveal trade-offs among heuristic baselines, Behavior Cloning (BC), and a Large Language Model (LLM)-based planner.",
-      "published": "2026-11-25T18:58:56Z",
-      "updated": "2026-11-25T18:58:56Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34925v1"
+      "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories. We evaluate two widely used classification strategies: zero-shot prompting of large language models (LLMs) and supervised fine-tuning of BERT-family classifiers. Our experiments involve eight LLMs and five encoders fine-tuned using a separate corpus of 938,484 labeled text samples. Under their respective evaluation protocols, Gemini achieves the highest LLM order-robust accuracy (93.53%), while CamemBERT achieves the highest encoder strict pairwise accuracy (72.45%). The two strategies exhibit complementary recognition patterns. Our analyses show that stronger preferences do not necessarily accompany higher accuracy, candidate order substantially affects several LLMs, and source-based classification transfers imperfectly to regional lexical recognition. Moreover, identifying the relevant variants does not guarantee correct regional attribution. These findings motivate dedicated contrastive evaluation of regional linguistic knowledge beyond general multilingual capabilities. The methodology can be adapted to other linguistic varieties. The benchmark, code, and experimental results are publicly available on GitHub, and the benchmark and five fine-tuned classifiers are available on Hugging Face.",
+      "published": "2026-11-30T18:52:48Z",
+      "updated": "2026-11-30T18:52:48Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41884v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.34903v1",
-      "title": "ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration",
+      "id": "http://arxiv.org/abs/2611.37841v2",
+      "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
       "authors": [
-        "Tianru Zhang",
-        "Mayank Nautiyal",
-        "Hugo Eidmann",
-        "Prashant Singh",
-        "Ekta Vats"
+        "Ali Sharifi-Zarchi",
+        "Amir Bahmani"
       ],
-      "summary": "Processing long videos with multimodal large language models (MLLMs) is prohibitively expensive, making informative frame selection essential for accurate video understanding. The default uniform sampling often misses task-relevant keyframes, while recent training-free selectors instead pick frames by how well each one matches the question under an image-text alignment (ITA) score. However, we show that ITA signals correspond poorly with the MLLM's true needs: their rankings correlate weakly with downstream accuracy and are even negatively correlated on over 40% of questions, whereas the MLLM's internal yes/no judgment yields a much stronger signal. We present ProbFaS, a training- and label-free probabilistic pipeline that fuses both signals for key frame selection. ProbFaS treats dense ITA scores as cheap, biased measurements and sparse MLLM judgments as accurate, costly ones, unifying them via co-kriging, a multi-fidelity Gaussian process, to calibrate relevance across all frames. A temporal determinantal point process then selects frames capturing relevance peaks while preserving temporal coverage. Across Video-MME, MLVU and LongVideoBench, ProbFaS is the most accurate among fourteen state-of-the-art training-free selectors and uniform sampling in 13 of 15 settings (8-128 frames), outperforming the strongest baseline by up to 3.1 percentage points. On MLVU and LongVideoBench, 32 ProbFaS frames match or surpass the top baseline at 128 frames and uniform sampling with up to 768 frames.",
-      "published": "2026-11-25T18:53:10Z",
-      "updated": "2026-11-25T18:53:10Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34903v1"
+      "summary": "The surprising ability of large language models to work directly on neural network weights, known as weight-space programming, may reflect genuine generalization or familiarity with common architectures. Because prior evidence comes from a few experiments on standard designs, how far this capability extends to unfamiliar networks and tasks remains unclear. We introduce the Weight Engineering Benchmark (WEBench): 210 tasks across 56 families and 10 categories of operations for creating, modifying, and analyzing small networks, so failures cannot be blamed on scale. Each family is hardened by varying one design factor at a time, with at least three instances per task. We evaluated GPT-6-Astra (Astra 6) once per instance with no training or fitting and at most 50 network runs. Astra 6 passed 1,218 of 1,461 scored instances (83%), generalizing to rare sine and triangle-wave units, million-step sequences, and all 448 instances determined by weights alone. Many successes use human-verifiable mathematics, such as the Chinese remainder theorem, covariances recovered from stored normalization statistics, and exact-arithmetic proofs. Yet generalization has a clear limit: Astra 6 failed in all 10 categories, and 8 of them contain tasks on which it failed most instances. Nearly all failures involve learned weights graded on unseen real data, and in the failures we analyzed, Astra 6 relied on unchecked false assumptions. On 30 instances of ten tasks where Astra 6 performed worst, we evaluated seven more models. Accuracy rose sharply from Astra 6 to Astra 6.2, with Claude Fable 5.2, Gemini 4 Neon, and ChatGPT Sol 6.1 trailing Astra 6.2 and all three open-weight models behind the commercial models. Every commercial model solved all constructed-weight instances; unseen real-data tasks separated them sharply. Tasks, weights, and attempt records are at https://github.com/StanfordBioinformatics/WEBench.",
+      "published": "2026-11-27T18:03:35Z",
+      "updated": "2026-11-30T18:52:30Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.37841v2"
     },
     {
-      "id": "http://arxiv.org/abs/2611.26073v2",
-      "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+      "id": "http://arxiv.org/abs/2611.41879v1",
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
       "authors": [
-        "Nagham Omar",
-        "Rotem Dror",
-        "Almog Gueta",
-        "Avigdor Gal",
-        "Roi Reichart",
-        "Nitay Calderon"
+        "Dong Chen",
+        "Shuai Ge",
+        "Yu Fu",
+        "Xiangyu Ren",
+        "Zhihao Zhang",
+        "Hao Wang",
+        "Changshuo Wang",
+        "Jiayi Ji",
+        "Henghui Ding",
+        "Shuting He"
       ],
-      "summary": "Large language models (LLMs) are increasingly used as judges and graders to replace human annotators, raising the question of when such replacement is statistically justified. To support such decisions, the Alternative Annotator Test (Alt-Test) was introduced for dense settings where all items are annotated by the same annotators. However, in many large-scale annotation settings, items are annotated by different subsets of annotators. We therefore propose the Alternative Annotator Test with Resampled Annotations (AltRA-Test), a statistical test that does not require that all items are annotated by the same annotators. AltRA-Test uses a bootstrap that resamples items, draws k human annotations for each item, and substitutes one of them with an LLM annotation. This produces paired all-human and mixed human-LLM panels. A replacement is supported when the inter-annotator agreement (IAA) of the mixed panel is statistically non-inferior to the IAA of the all-human panel, i.e., when the LLM preserves the signal that the human annotators share. We establish that AltRA-Test is a consistent test of asymptotic level alpha. We then evaluate it through simulations and real-world experiments in which we test 18 LLMs and 5 prompting techniques on 20 datasets across text, image, audio, and video. Across these evaluations, about 100 items often suffice for the test. In simulations, where we know whether the LLM is a better or a worse annotator than the humans, AltRA-Test makes more correct replacement decisions than existing baselines. In real-world data experiments, LLMs pass the test in about half of the setups, depending mainly on the task. Since replacement is not always justified, we encourage researchers to test it for their task.",
-      "published": "2026-11-19T13:15:13Z",
-      "updated": "2026-11-25T18:49:16Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.26073v2"
+      "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
+      "published": "2026-11-30T18:51:01Z",
+      "updated": "2026-11-30T18:51:01Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41879v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.34881v1",
-      "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
+      "id": "http://arxiv.org/abs/2611.41874v1",
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
       "authors": [
-        "Siddhartha Gairola",
-        "Jiahao Xie",
-        "Anna Kukleva",
-        "Francesco Locatello",
-        "Bernt Schiele"
+        "Ben Krause"
       ],
-      "summary": "Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on their typical neighbors rather than the objects' own visual features, which we call typicality bias. While extensively studied in the pre-Transformer era, it has often been assumed that architectural and scale improvements would naturally solve it, and a systematic diagnostic across the modern vision stack remains absent. We provide such a diagnostic framework. We measure typicality bias via normalized pointwise mutual information (NPMI) over object pairs, and introduce STRANGE-Bench (Synthetic Typicality-RANked Grounded Evaluation Benchmark): a photorealistic, layout-controlled benchmark spanning 17 sub-tiers from typical to never-co-occurring object pairs. Across five model families (specialist detectors, open-vocabulary detectors, self-supervised, vision-language, and multimodal large language models) and three recognition tasks (supervised detection, open-vocabulary detection, and classification), the bias is prevalent: gaps of 5-11 p.p. persist when objects appear outside their typical company, and do not consistently shrink with scale. To mitigate it, we turn to data augmentation: existing augmentations are designed for visual diversity, not for breaking co-occurrence shortcuts, and sample from the very distribution that produces typicality bias. We propose Anchor-Atypicality Sampling (AAS), a simple sampling rule for paste-based augmentations that uses the NPMI signal to tilt the training-time co-occurrence distribution toward atypical partners. AAS reduces the typicality gap by up to 1.6 p.p. on natural-image COCO splits and 23.0 p.p. on synthetic STRANGE-Bench across three model families, without sacrificing overall performance.",
-      "published": "2026-11-25T18:39:28Z",
-      "updated": "2026-11-25T18:39:28Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34881v1"
+      "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will use and favoring experts whose weights are already in RAM. We propose Residency-Biased Attention (RBA) for streaming attention data. Millie 2 uses an earlier layer's state to score a compact index of the full history, giving a bonus to blocks whose keys and values are already in RAM. The model fetches missing blocks while earlier layers compute. The destination layer then computes attention with the per-token keys and values of its selected blocks. To recover model quality, we keep the compressed weights fixed and train their shared scales under the same expert-selection constraints used on the phone. The resulting model scores close to its parent across reasoning, coding, instruction-following, and agentic benchmarks. We also evaluate browser and Android agents with model inference on the phones. These methods make it practical to run a large language model at long context on a phone even when its compressed weights and attention history together far exceed the phone's RAM.",
+      "published": "2026-11-30T18:49:24Z",
+      "updated": "2026-11-30T18:49:24Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41874v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.34868v1",
-      "title": "A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom",
+      "id": "http://arxiv.org/abs/2611.41871v1",
+      "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
       "authors": [
-        "Joy Bose",
-        "Srinivas Adyapak"
+        "Tobias Möltner",
+        "Peter Manzl",
+        "Sebastian Weyrer",
+        "Michael Pieber"
       ],
-      "summary": "Large Language Models (LLMs) are increasingly integrated into telecommunications for customer service, network analytics, and operational support. While offering efficiency and innovation, their deployment raises critical privacy, security, and ethical challenges due to the uniquely sensitive and longitudinal nature of telecom data. This paper presents a survey of LLM risks and safeguards in telecom context. Our survey introduces a telecom-specific taxonomy linking privacy, security, and ethics with use cases and outlines open research challenges such as longitudinal data privacy, cross-border compliance, and scalable guardrails.",
-      "published": "2026-11-25T18:33:07Z",
-      "updated": "2026-11-25T18:33:07Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34868v1"
+      "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models (VLMs) can generate physically correct multibody simulation code directly from sketches of mechanical models. In an automated closed-loop benchmark, 23 parameterized mechanical models are rendered as annotated sketches, and every generated simulation model is verified against ground truth by executability, graph isomorphism, and parameter and trajectory agreement. Across 12 open-weight VLMs, a two-stage pipeline that first extracts a code-agnostic intermediate representation of the sketched mechanical model doubles the success rate of simulation code generation compared to direct code generation by the VLM (48.0% vs. 23.9%). With code generation held fixed by a single coder LLM, so that only perception varies, replacing the textual description with a sketch lowers success from 94.8% to 48.0%, and to 78.2% when the textual description accompanies the sketch. An ablation attributes the gain to pre-selecting the element types shown in the sketch. Error classification and robustness tests to scaling and rotation locate the remaining failures in reading the drawing rather than in code generation. The pipeline transfers to hand-drawn sketches. Turning an engineer's sketch directly into a verified dynamic simulation opens a route to automating model creation in computational mechanics.",
+      "published": "2026-11-30T18:48:37Z",
+      "updated": "2026-11-30T18:48:37Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41871v1"
     },
     {
-      "id": "http://arxiv.org/abs/2601.18685v6",
-      "title": "LLAMA LIMA: A Living Meta-Analysis on the Effects of Generative AI on Learning Mathematics",
+      "id": "http://arxiv.org/abs/2611.41870v1",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
       "authors": [
-        "Anselm Strohmaier",
-        "Samira Bödefeld",
-        "Oliver Straser",
-        "Frank Reinhold"
+        "Engin Deniz Alpman",
+        "Hüseyin Oktay Altun"
       ],
-      "summary": "The capabilities of generative AI in mathematics education are rapidly evolving, posing significant challenges for research to keep pace. Research syntheses remain scarce and risk being outdated by the time of publication. We present a Living Meta-Analysis (LIMA) on the effects of generative AI-based interventions on mathematics learning. We update the literature base every two months and apply a cumulative Bayesian multilevel meta-regression model. This paper reports results from the sixth version, including 37 studies, five of which were added since the fifth version. Results indicate a robust overall positive effect (g = 0.52, 95% CrI [0.32, 0.72]) and no evidence in favor of publication bias. Moderator analyses provided strong evidence for including integration mode, intervention dose, and grouping. Estimated effects were larger when generative AI supplemented teacher instruction, with greater intervention dose, and in group, teacher-led, or tutoring settings. For the remaining moderators, evidence was moderate or inconclusive.",
-      "published": "2026-01-26T17:00:52Z",
-      "updated": "2026-11-25T18:32:34Z",
-      "pdf_url": "https://arxiv.org/pdf/2601.18685v6"
+      "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property tasks (hh-rlhf, XSTest, MATH-500) and fold into a single dot product with zero extra VRAM. Transfer degrades on behavioral sycophancy (where counter-bias drops reflect label disagreement), 4K indirect injection, and adaptive evasion. Two findings stand out. First, a zero-hyperparameter mean-shift (difference-of-means) probe transferred best on all four mechanism tasks and matched or beat source-CV L2-logistic regression. Second, better alignment does not mean better transfer: whitened rotations hurt transfer at $N = 600$, and Ridge, Kernel Ridge, and MLPs beat even Scaled Procrustes in $R^2$ and cosine yet trail in transfer at every $N$ up to 20,000. Multi-source averaging closes 38%-46% of remaining non-ceiling gaps without target labels, and held-out in-domain XSTest calibration yields 4.8% false alarms at 82% unsafe recall.",
+      "published": "2026-11-30T18:48:34Z",
+      "updated": "2026-11-30T18:48:34Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41870v1"
     },
     {
-      "id": "http://arxiv.org/abs/2503.21934v6",
-      "title": "Proof or Bluff? Evaluating LLMs on 2025 USA Math Olympiad",
+      "id": "http://arxiv.org/abs/2611.41836v1",
+      "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
       "authors": [
-        "Ivo Petrov",
-        "Jasper Dekoninck",
-        "Lyuben Baltadzhiev",
-        "Maria Drencheva",
-        "Kristian Minchev",
-        "Mislav Balunović",
-        "Nikola Jovanović",
-        "Martin Vechev"
+        "Stavros Anangou",
+        "Christoph Salge"
       ],
-      "summary": "Recent mathematical benchmarks indicate that large language models (LLMs) achieve strong performance in mathematical competitions such as AIME, with leading models attaining scores comparable to or exceeding those of top human participants. However, these benchmarks evaluate models solely based on final numerical answers, neglecting rigorous reasoning and proof generation which are essential for real-world mathematical tasks. To address this, we introduce a comprehensive evaluation of full-solution reasoning for challenging mathematical problems. Using expert human annotators, we evaluated several state-of-the-art reasoning models on the six problems from the 2025 USAMO within hours of their release. Our results show that all tested models struggle significantly, with none exceeding a score of 30%, and most achieving only trivial scores below 5%. Through a detailed analysis of reasoning traces, we identify the most common failure modes and find several unwanted artifacts arising from the optimization strategies employed during model training. Overall, our results underscore the limitations of current LLMs in tasks requiring deep mathematical understanding and emphasize the need for significant advances in reasoning and proof generation capabilities.",
-      "published": "2025-03-27T19:21:05Z",
-      "updated": "2026-11-25T18:27:27Z",
-      "pdf_url": "https://arxiv.org/pdf/2503.21934v6"
+      "summary": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but existing definitions are poorly suited to the task. As Westra et al. (2024) argue for animals, prevailing definitions presuppose a human norm psychology, including shared intentionality and advanced belief attribution. Applied to AI, this framing restricts the search to norms produced by human-like cognition and misses norm-like processes that arise through different means. We propose a cognition-agnostic, behavioural definition that looks for norms in group-level regularities rather than individual psychological capacities. Following comparative work, a regularity is normative only if it is socially maintained; we operationalise social maintenance as three measurable properties: minimal social interaction (information flow), a stake, and the means to affect that stake. We add a multiple-equilibria criterion, under which different communities under similar conditions can converge on different stable regularities; this captures the arbitrariness characteristic of norms. The definition yields three tests that can be run on any multi-agent system. We apply them to two LLM case studies and argue that current research either seeks human-like psychology in LLMs or loads stakes into agents explicitly, and so cannot reveal the stakes LLMs bring with them. We propose a two-step approach that first detects normative regularities behaviourally and then investigates the mechanisms behind them, including emulated stakes inherited through training.",
+      "published": "2026-11-30T18:34:57Z",
+      "updated": "2026-11-30T18:34:57Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41836v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.34848v1",
-      "title": "Put the World Back: Timestamps Matter in Time Series Reasoning",
+      "id": "http://arxiv.org/abs/2611.41822v1",
+      "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
       "authors": [
-        "Tingrui Huang",
-        "Yuanyuan Deng",
-        "Qingren Yao",
-        "Joaquin Vanschoren",
-        "Mykola Pechenizkiy",
-        "Songgaojun Deng"
+        "Shuitsu Koyama",
+        "Hiroki Nishimaki",
+        "Koki Seno",
+        "Yusuke Takagi",
+        "Hina Kogure",
+        "Yuiga Wada",
+        "Shunya Nagashima"
       ],
-      "summary": "Large language models (LLMs) are increasingly applied to time series reasoning. However, current evaluations often give models events in chronological order and already matched to the time series. This makes it unclear whether models use timestamps to connect events with observations or simply take shortcuts. To expose this ambiguity, we reformulate time series reasoning from a world-to-series projection perspective, viewing timestamps as explicit indices that connect numerical observations and external events to shared world states. We identify three structures that timestamps can make explicit: temporal causal structure, time semantics, and event-series alignment. Building on this perspective, we develop a diagnostic protocol that distinguishes timestamp-grounded reasoning from correlational shortcuts, a distinction that accuracy-based benchmarks cannot make. Controlled interventions on 310 questions from two tasks show that high accuracy can persist when timestamps are replaced by relative offsets or removed, while breaking event-series alignment induces systematic failures. When context is pre-aligned, models barely need timestamps. When order is missing, they use dates to recall world knowledge. Without dates, they rely on correlational shortcuts and rarely notice incorrect timestamps. These findings show that high accuracy on pre-aligned, ordered inputs does not establish that a model uses timestamps to synchronize observations with the world. We release our code, model outputs, and trajectory labels at https://github.com/tingrui-huang/timestamps-matter.",
-      "published": "2026-11-25T18:23:07Z",
-      "updated": "2026-11-25T18:23:07Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34848v1"
+      "summary": "Text-to-audio generation has progressed rapidly toward realistic and diverse audio synthesis, yet reliable evaluation remains an open challenge. Widely used embedding-similarity metrics (e.g., CLAPScore) provide a useful signal for overall relevance but are not well-suited to fine-grained semantic alignment or compositional reasoning. To address this, we propose Dahlia, a multimodal large language model (MLLM)-based automatic evaluation metric that calibrates MLLM score distributions using embedding-based audio-caption alignment features. Specifically, Dahlia combines an Audio-to-Caption Alignment (A2C-Align) module with score distribution encoding and blending, leveraging both MLLM-based reasoning and similarity-based cross-modal evidence. Across XACLE, RELATE, and Clotho, Dahlia achieves the best SRCC among the compared metrics on all three benchmarks.",
+      "published": "2026-11-30T18:28:05Z",
+      "updated": "2026-11-30T18:28:05Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41822v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.34841v1",
-      "title": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
+      "id": "http://arxiv.org/abs/2611.41807v1",
+      "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
       "authors": [
-        "Masahiro Kato"
+        "Dimitrios Andreakis",
+        "Robert E. Blackwell",
+        "Anthony G. Cohn",
+        "Manolis Koubarakis"
       ],
-      "summary": "We consider the problem of constructing knowledge bases for applications based on large language models, in which the structure of a knowledge base determines how an application can retrieve and connect the information needed to answer a question. We study Self-Structuring Learning, a setting in which questions and expected answers guide the construction of a persistent knowledge base whose editable structure can be a graph schema or the organization of linked knowledge documents. We propose Knowledge-Base Gradient Descent, which diagnoses discrepancies between expected answers and responses obtained through the current knowledge base. At each round, the method proposes a structural edit, rebuilds the knowledge base, and adopts the edit when the learning loss decreases. The retained structure is evaluated on other questions about the same sources. By randomizing over candidate edits, we express the loss change of an edit as a derivative with respect to the probability of selecting it, and we evaluate joint edits as single candidates because their changes interact. Schema Descent instantiates the method for graph schemas. In experiments on large documents, each a bundle of research papers, the updated knowledge cards and graph schemas obtain higher mean Answer F1 on held-out generated questions than their initial structures, with schema gains in every document. On human questions, mean F1 rises for schemas and falls for cards: the updated structures serve the kind of question they were learned from.",
-      "published": "2026-11-25T18:19:02Z",
-      "updated": "2026-11-25T18:19:02Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34841v1"
+      "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices (e.g., real-time embodied robotics and local navigation agents). In this paper, we investigate whether small language models can be fine-tuned to reliably perform cardinal direction reasoning. Through a controlled, 11-part diagnostic ablation study on the benchmark of Cohn and Blackwell (2024) (hereafter referred to as the COSIT-CD benchmark), we evaluate a 1-billion-parameter model (gemma-3-1b-it) to reverse-engineer its spatial learning mechanics. We discover that text-based small language models do not possess an inherent capacity for cardinal direction reasoning; rather, their spatial deduction relies heavily on discrete syntactic pattern matching. We demonstrate that while In-Context Learning and generic spatial datasets (StepGame) fail to bridge this reasoning gap, targeted weight updates can teach the model to correctly apply conflicting spatial rules and ignore irrelevant vocabulary. Ultimately, we define the \"Minimum Viable Dataset\", a rigorously curated framework designed to isolate the exact syntactic thresholds required for cardinal direction reasoning. By explicitly mapping these syntactic structures, our model trained on this dataset achieves 100.00% accuracy on the COSIT-CD benchmark, demonstrating that reliable, domain-specific spatial logic can be embedded directly into highly constrained architectures. All scripts, datasets, and experimental results are publicly available at our GitHub repository (https://github.com/EncodedMind/Can-Small-Language-Models-reason-about-cardinal-directions).",
+      "published": "2026-11-30T18:24:02Z",
+      "updated": "2026-11-30T18:24:02Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41807v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.34832v1",
-      "title": "Proverbs As A Window On Collective Prescriptions",
+      "id": "http://arxiv.org/abs/2611.41785v1",
+      "title": "LLMs Leak Secrets Through Unrelated Outputs",
       "authors": [
-        "Tomás Lejarraga",
-        "Dirk U. Wulff",
-        "Ralph Hertwig"
+        "Kayshav Bhardwaj",
+        "Yigitcan Kaya",
+        "Christopher Kruegel",
+        "Giovanni Vigna"
       ],
-      "summary": "Proverbs, as repositories of traditional wisdom, have informed human reasoning for millennia. Yet the collective prescriptions they encode have remained largely unquantified. We introduce a computational framework to analyze nearly 50,000 English-language proverbs. Using large language models, validated against human judgments, we map the topical landscape of proverbs, assess their prescriptive power, and quantify their recommendations on key dimensions of human judgment and behavior. We find that most proverbs are prescriptive, offering guidance in domains under individual control, such as preparation and prudent action, whereas proverbs about uncontrollable circumstances, such as fate and mortality, tend to describe rather than prescribe. When prescriptive proverbs take a consistent stance, they favor caution over risk, long-term over short-term outcomes, honesty over deception, and kindness over malice, and show a moderate tendency toward suspicion over trust. On dimensions involving genuine trade-offs, especially autonomy versus compliance, proverbs provide contradicting advice rather than a single recommendation. This analysis provides a quantitative map of the collective prescriptions in a culture's proverbial wisdom, revealing a core of prudent, honest, and forward-looking guidance alongside varied advice where circumstances dictate the best course of action.",
-      "published": "2026-11-25T18:12:23Z",
-      "updated": "2026-11-25T18:12:23Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34832v1"
+      "summary": "Privacy defenses for large language models (LLMs) generally assume that confidential context remains safe unless a response repeats or implies it. We show that secrets in a model's context also perturb its token probability distribution on unrequested tasks, creating an inference-time statistical channel we call subliminal leakage. In an open-weight setting, an adversary can rank candidate secrets directly by evaluating the teacher-forced log-likelihood of observed outputs under the victim model. When we place a four-digit PIN in Qwen3-8B's system prompt alongside a secrecy instruction and request random integer lists, a single output identifies the active condition across four PINs and a no-password control with 77.2% accuracy (20.0% chance), remaining above 73% after removing exact matches, digit permutations, and Hamming-distance-1 neighbors. Aggregating roughly 20 strictly filtered outputs recovers 24 of 50 held-out PINs (48%) exactly across all 10,000 candidates (0.01% chance) and places 36 of 50 (72%) in the top five. Same-model detection generalizes across Qwen3-8B (68.6%), Phi-3.5-Mini (59.1%), and OLMo-2-7B (44.3%) against a 14.3% baseline, and stays at 44.0% (20.0% chance) even when the prompt warns of leakage audits. Hidden-state probes confirm that PIN digits remain linearly decodable during generation, showing that lexical filters and secrecy instructions leave open a statistical channel in stochastic outputs.",
+      "published": "2026-11-30T18:16:34Z",
+      "updated": "2026-11-30T18:16:34Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41785v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.34831v1",
-      "title": "Repairing the Trustworthiness of Distilled Language Models",
+      "id": "http://arxiv.org/abs/2611.41777v1",
+      "title": "From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs",
       "authors": [
-        "Kumar Shubham",
-        "Devendra Vyas",
-        "Vidushi Agarwal",
-        "Jayin Khanna",
-        "Prathosh AP"
+        "Jiaqi Li",
+        "Guangming Wang",
+        "Shuntian Zheng",
+        "Xiaoman Lu",
+        "Hoang Hai Pham",
+        "Shuyan Zhang",
+        "Yue Wen",
+        "Yixian Shen",
+        "Yongbo Chen",
+        "Sai Gu",
+        "Hesheng Wang",
+        "Yu Guan"
       ],
-      "summary": "Knowledge distillation enables the deployment of large language models through smaller student models, but the compression process can introduce regressions in trustworthiness even when downstream performance is preserved. Repairing such failures is challenging because the original distillation corpus is often unavailable, while direct preference optimization may alter capabilities inherited from the teacher. We propose a targeted repair framework based on the proximal Bregman response function (PBRF) that addresses both limitations. We estimate the curvature required for PBRF using a surrogate proxy dataset, removing dependence on the original transfer corpus, and extend the framework to preference-based supervision through an odds-ratio objective. This enables the use of preferred and dispreferred response pairs while constraining changes to the distilled model. Our results show that the proposed approach improves targeted trustworthiness behaviors for both pre-training and post-training models while largely preserving downstream performance, providing a practical alternative to re-distillation or unconstrained preference optimization. Our experiment results show that across different distilled models, the trustworthy regression can be improved by up to 8% with less than 1% decrement in perplexity.",
-      "published": "2026-11-25T18:12:20Z",
-      "updated": "2026-11-25T18:12:20Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.34831v1"
+      "summary": "Streaming video Large Language Models (LLMs) attend to growing visual histories, increasing Key--Value (KV) cache and per-frame attention cost with video length and threatening real-time processing. Recent video LLMs introduce textual timestamps, which improve temporal grounding but further strain the token budget. Existing pruning retains selected visual tokens from each frame, discarding evidence while leaving timestamps underused as memory. We instead view compression as evidence consolidation: discarded visual information should survive in retained visual tokens and timestamps, without training or additional long-term KV-cache positions. To make retained visual tokens effective evidence carriers, we propose CoverFold, a causal pruner that protects temporal changes, selects representatives spanning diverse visual content, and folds similar discarded features into them. To preserve fine details folding may obscure, we further introduce Timestamp Evidence Consolidation (TEC), a plug-and-play module that exploits the frozen LLM's existing timestamp-attention pathway to transfer original dropped-token evidence into timestamps before eviction. Together with CoverFold, it improves Charades-STA mIoU by 9.03 over NovaCov at 12.5% retention, reaching 94.7% of unpruned accuracy, with 6.7% extra per-step latency at one hour. Our full approach achieves 4.6X faster per-frame processing than unpruned inference at 10 minutes and supports hour-long streams with only 14.44 GiB of GPU memory. Code will be released at https://github.com/JiaqiLi404/TEC.",
+      "published": "2026-11-30T18:12:27Z",
+      "updated": "2026-11-30T18:12:27Z",
+      "pdf_url": "https://arxiv.org/pdf/2611.41777v1"
     }
   ]
 }
