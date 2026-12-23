@@ -1,194 +1,190 @@
 {
-  "generated_at_utc": "2026-12-16T11:03:02Z",
+  "generated_at_utc": "2026-12-23T04:52:49Z",
   "query": "(all:\"large language model\" OR all:\"generative ai\")",
   "max_results": 12,
   "count": 12,
   "papers": [
     {
-      "id": "http://arxiv.org/abs/2612.25148v1",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "id": "http://arxiv.org/abs/2411.14516v3",
+      "title": "Memory Backdoor Attacks on Neural Networks",
       "authors": [
-        "Ardalan Aryashad",
-        "Parsa Razmara",
-        "Tina Khezresmaeilzadeh",
-        "Sajjad Ghiasvand",
-        "Seyedarmin Azizi"
+        "Eden Luzon",
+        "Guy Amit",
+        "Roy Weiss",
+        "Torsten Krauß",
+        "Alexandra Dmitrienko",
+        "Yisroel Mirsky"
       ],
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.",
-      "published": "2026-12-15T18:59:39Z",
-      "updated": "2026-12-15T18:59:39Z",
-      "pdf_url": "https://arxiv.org/pdf/2612.25148v1"
+      "summary": "Neural networks are often trained on proprietary datasets, making them attractive attack targets. We present a novel dataset extraction method leveraging an innovative training time backdoor attack, allowing a malicious federated learning server to systematically and deterministically extract complete client training samples through a simple indexing process. Unlike prior techniques, our approach guarantees exact data recovery rather than probabilistic reconstructions or hallucinations, provides precise control over which samples are memorized and how many, and shows high capacity and robustness. Infected models output data samples when they receive a patternbased index trigger, enabling systematic extraction of meaningful patches from each clients local data without disrupting global model utility. To address small model output sizes, we extract patches and then recombined them. The attack requires only a minor modification to the training code that can easily evade detection during client-side verification. Hence, this vulnerability represents a realistic FL supply-chain threat, where a malicious server can distribute modified training code to clients and later recover private data from their updates. Evaluations across classifiers, segmentation models, and large language models demonstrate that thousands of sensitive training samples can be recovered from client models with minimal impact on task performance, and a clients entire dataset can be stolen after multiple FL rounds. For instance, a medical segmentation dataset can be extracted with only a 3 percent utility drop. These findings expose a critical privacy vulnerability in FL systems, emphasizing the need for stronger integrity and transparency in distributed training pipelines.",
+      "published": "2024-11-21T16:09:16Z",
+      "updated": "2026-12-22T14:42:22Z",
+      "pdf_url": "https://arxiv.org/pdf/2411.14516v3"
     },
     {
-      "id": "http://arxiv.org/abs/2611.00391v2",
-      "title": "Rethinking KV Cache Eviction for Agentic LLM Serving",
+      "id": "http://arxiv.org/abs/2609.37659v2",
+      "title": "Are In-Context Images Worth a Few Dimensions?",
       "authors": [
-        "Jiakun Fan",
-        "Han Meng",
-        "Yuxuan Xia",
-        "Hao Mark Chen",
-        "Dong Li",
-        "Dimitrios S. Nikolopoulos"
+        "Adhemar de Senneville",
+        "Xavier Bou",
+        "Jérémy Anger",
+        "Rafael Grompone",
+        "Gabriele Facciolo"
       ],
-      "summary": "Key-value (KV) caches impose substantial memory pressure on large language model serving systems, requiring cache eviction when capacity is insufficient. Existing mechanisms typically evict KV from the ends of cached sequences to preserve prefix sharing across requests. However, agent workloads repeatedly reuse long histories across successive turns. Recomputing the KV cache for tokens near the end of a sequence is substantially more expensive than for earlier tokens because their attention computation involves longer histories. To address this problem, we propose preserving shared prefixes and evicting the KV cache from the beginning of the remaining history while retaining the cached suffix. We build Penelope around this strategy by co-designing the eviction policy, KV recomputation, and unified GPU-CPU cache management. Returning requests reuse the KV cache retained in GPU or CPU memory and recompute only missing segments while preserving reuse of the cached suffix. We implement Penelope in SGLang and evaluate it on three Qwen3 model sizes using real agent traces. Compared with SGLang, Penelope reduces mean time to first token by up to 60% and job completion time by up to 37% with a GPU-only cache, and by up to 76% and 60% with a two-tier GPU-CPU cache.",
-      "published": "2026-10-30T21:14:26Z",
-      "updated": "2026-12-15T18:53:25Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.00391v2"
+      "summary": "There has been significant work on understanding the In-Context Learning capabilities of Large Language Models, especially on the induction circuit. For a few-shot classification task, the induction circuit leverages linear representations of each labeled example in-context in order to classify an unlabeled query. However, few works focus on how those linear representations are built in the first place. Leveraging the expressivity of the vision modality compared to text, we uncover a Shared Discriminative Geometry (SDG) inside Large Vision Language Models (LVLMs). It is a low-dimensional space, shared across all image classification tasks, in which in-context images are compressed into linearly separable representations later used to perform classification. We observe that this is the result of the model performing a dimensionality reduction of vision representations in early layers. In order to explain this phenomenon: (1) We show analytically that linear self-attention can perform a dimensionality reduction by projecting in-context data onto its principal components, with each layer implementing one gradient descent step toward this objective. (2) We provide evidence that trained LVLMs reduce the dimensionality of vision representations in early layers via a similar mechanism.",
+      "published": "2026-09-29T14:20:32Z",
+      "updated": "2026-12-22T14:41:37Z",
+      "pdf_url": "https://arxiv.org/pdf/2609.37659v2"
     },
     {
-      "id": "http://arxiv.org/abs/2612.25099v1",
-      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "id": "http://arxiv.org/abs/2612.37194v1",
+      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
       "authors": [
-        "Xuan Zhong Feng",
-        "Keying Lyu",
-        "Anas H. Alzahrani"
+        "Yufei Chen",
+        "Yukun Zhao",
+        "Lingyong Yan",
+        "Shuaiqiang Wang",
+        "Dawei Yin",
+        "Pengjie Ren",
+        "Zhumin Chen",
+        "Maarten de Rijke",
+        "Zhaochun Ren"
       ],
-      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independent, agentic prototype for rapid clinical practice guideline drafting. CPGLM connects a search guided by population, intervention, comparator and outcomes (PICO) with a guideline generation pipeline that extracts structured trial evidence from the retrieved studies, derives GRADE-style outcome profiles, identifies minimally important difference (MID) and responder threshold context, constructs Evidence-to-Decision records, drafts recommendations, and performs quality review before rendering a guideline. The design separates deterministic clinical logic from language model tasks. Rules determine recommendation strength, outcome grouping, and traceability checks, whereas the language model supports extraction, narrative annotation, recommendation prose, and adversarial review. Across six tasks and eight model configurations, the benchmark reported mean check pass rates of 100% for evidence-to-recommendation consistency and 28.2% for MID use. A separate retrospective audit of 11 archived outputs found that all 16 numeric threshold records linked to decision records, but only five linked to a recommendation. No reference conclusion was available for comparing recommendation direction in those 11 outputs. These results demonstrate the feasibility of an auditable drafting workflow and identify checks that still require expert interpretation.",
-      "published": "2026-12-15T18:44:49Z",
-      "updated": "2026-12-15T18:44:49Z",
-      "pdf_url": "https://arxiv.org/pdf/2612.25099v1"
+      "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher distributions from the student's partial context can be inaccurate and propagate errors during on-policy training. To address both issues, we propose hindsight-informed on-policy distillation (HI-OPD), which pairs standard OPD supervision as an imitation term with calibrated turn-level hindsight credit from the teacher based on the complete trajectory and outcome as a progress term and balances them through a dynamic imitation weight. In the early stage of training, the imitation term dominates so the student improves by imitating the teacher; as the student grows stronger and samples effective actions more frequently, the imitation weight reduces imitation and the progress term takes the lead. Building on the more reliable supervision provided by the teacher from complete trajectory information, the dynamic imitation weight of HI-OPD improves the student's basic capability while preserving its own exploration space. Across Qwen3-0.6B, 1.7B, and 4B on ALFWorld, WebShop, and ScienceWorld, HI-OPD outperforms reinforcement learning (RL) and OPD baselines overall and surpasses the 30B teacher across all three benchmarks at 4B. Ablations and analyses further verify its effectiveness.",
+      "published": "2026-12-22T14:41:12Z",
+      "updated": "2026-12-22T14:41:12Z",
+      "pdf_url": "https://arxiv.org/pdf/2612.37194v1"
     },
     {
-      "id": "http://arxiv.org/abs/2612.25078v1",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "id": "http://arxiv.org/abs/2612.37185v1",
+      "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
       "authors": [
-        "Yasmin Moslem",
-        "John D. Kelleher"
+        "Hanwen Zhang",
+        "Dusit Niyato",
+        "Yinqiu Liu",
+        "Wei Zhang"
       ],
-      "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) with a roofline bound computed from public specifications and with learned corrections to it. We hold out GPUs, GPU families, models, and attention designs from 3,286 runs of the public InferenceX benchmark. We then test the methods blind on five batches of our own measurements on eleven GPUs, released as ServeRoofline-Bench. Near the training data, the learned methods have median TPOT errors of 11.7 to 12.4%, against 68.5% for the bound. On our runs, corrections trained on InferenceX alone overestimate latency on about nine runs in ten. Most InferenceX runs serve large models on four or eight GPUs and stay far below the bound, while most of ours use one or two GPUs and come close to it. Adding 530 of our runs to the InferenceX training data reduces the correction's median error from 63.0% to 11.5% on three GPUs absent from all training data, with models that are in our training runs. Scored on held-out InferenceX runs, the same addition significantly lowers the error at three of the six hold-out levels and raises it by 2.7 points at one. With one short run on the target GPU, rescaling the bound gives a median error below 7% in every blind test on NVIDIA GPUs, and 21.7 to 23.3% on AMD MI350X. On our NVIDIA runs, a correction trained on similar runs has a lower median error than the bound alone in every blind test where it was scored. We also release ServeRoofline, a tool that estimates TPOT before a deployment is measured, with or without one run on the target GPU.",
-      "published": "2026-12-15T18:38:29Z",
-      "updated": "2026-12-15T18:38:29Z",
-      "pdf_url": "https://arxiv.org/pdf/2612.25078v1"
+      "summary": "Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors. Under time-of-use pricing, simultaneous consumption scheduled by the IoT agents can create a new demand peak. Under real-time pricing, the peak can fluctuate between hours on consecutive days. To mitigate these effects, this paper proposes guardrails for IoT agents on home energy gateways. First, we measure how each IoT agent selects among equally priced hours and responds to energy price changes. We use these measurements to analyze the stability of price feedback and the effect on aggregate demand. Second, we develop gateway controls that randomize EV charging among schedules of similar cost and regulate how often agents revise their plans. Third, we evaluate these controls in a software testbed with 100 simulated homes and schedules generated by two LLMs. Under time-of-use pricing, randomizing EV charging among schedules of similar cost reduces the mean daily peak demand by 13% to 31% without increasing the mean household energy cost. The randomization and replanning controls require no LLM retraining and take approximately 14 and 3 us per schedule, respectively, in our Python implementation.",
+      "published": "2026-12-22T14:38:35Z",
+      "updated": "2026-12-22T14:38:35Z",
+      "pdf_url": "https://arxiv.org/pdf/2612.37185v1"
     },
     {
-      "id": "http://arxiv.org/abs/2612.25052v1",
-      "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
+      "id": "http://arxiv.org/abs/2612.37178v1",
+      "title": "Mode-Avoiding Unlearning via Negative-Order Rényi Divergence",
       "authors": [
-        "Luisa Porzio",
-        "Ali Aghazadeh Ardebili",
-        "Francesco Gariboldi",
-        "Anthony Tricarico",
-        "Massimo Stella"
+        "Efstratios Zaradoukas",
+        "Yuxiao Li",
+        "Davide Gabrielli",
+        "Gjergji Kasneci"
       ],
-      "summary": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 LLMs within the Math Education Digital Shadows framework. Design, methodology, approach - Across male- and female-coded personas, we compare: (i) psychometric responses (AMAS and MSEAQ); (ii) free associations captured via behavioural forma mentis networks; (iii) math-solving accuracy and confidence. A pooled regression compares the gender difference with the difference associated with explicit dislike of mathematics. Findings - Gender differences were limited across psychometric instruments: 6 of 28 model-scale comparisons were nominally significant. Female-coded personas expressed slightly more negative valence towards mathematics than male-coded personas (33.3% versus 30.0%; Cramer's V = 0.035), with no comparable difference for science. Explicit dislike of mathematics was associated with a substantially larger shift in anxiety-related responses than gender (8.6 versus 1.0 points), whereas mathematical accuracy and confidence showed no consistent gender separation. Originality, value - A cross-modal audit asks whether a conclusion survives when the representation changes. These findings show that math-related gender bias is not a fixed feature of LLMs: whether it emerges depends on which model is tested and, crucially, on how its responses are measured.",
-      "published": "2026-12-15T18:29:18Z",
-      "updated": "2026-12-15T18:29:18Z",
-      "pdf_url": "https://arxiv.org/pdf/2612.25052v1"
+      "summary": "Recent work on continual learning in Large Language Models (LLMs) shows that on-policy finetuning is implicitly biased toward the solution of minimal KL divergence from the base model, allowing reverse-KL-driven objectives to learn new knowledge while largely preserving prior capabilities. We argue that unlearning can be viewed as the inverse analogue of continual learning: rather than adding a mode while preserving the rest of the distribution, it must remove a specific forget mode while leaving the rest of the distribution untouched. Existing unlearning methods, however, typically rely on off-policy objectives that push the model toward an idealized unlearning target, leading to utility collapse. Since KL divergence is itself the $α\\to 1$ limit of the Rényi divergence family and minimizing any positive-order Rényi divergence only attracts a model toward a target distribution, we introduce MARU (Mode-Avoiding Rényi Unlearning), a method that uses the negative-order Rényi divergence as a natural mode-avoiding objective for unlearning. Unlike most existing methods, which regularize against a retain set, MARU is defined on the forget set alone and requires no retain data. Extensive experiments on the TOFU benchmark show that MARU leads in forgetting on the hardest forget split (10\\%) at 1B scale, while delivering substantially better resistance to membership inference attacks than comparable distillation-based methods, though these gains transfer less cleanly on MUSE. These results suggest that reframing unlearning through divergence geometry, rather than heuristic gradient objectives, offers a principled and effective path toward safe, controllable and utility-preserving unlearning in LLMs.",
+      "published": "2026-12-22T14:35:47Z",
+      "updated": "2026-12-22T14:35:47Z",
+      "pdf_url": "https://arxiv.org/pdf/2612.37178v1"
     },
     {
-      "id": "http://arxiv.org/abs/2612.24974v1",
-      "title": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
+      "id": "http://arxiv.org/abs/2612.35319v2",
+      "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
       "authors": [
-        "Adib Sakhawat",
-        "Tahsin Islam",
-        "Takia Farhin"
+        "Daniel Palamarchuk",
+        "Zhongzheng Xu",
+        "Sarah Wiegreffe"
       ],
-      "summary": "When two language models debate, does the side with the better arguments win ground? We had four OpenAI models argue assigned sides of 84 political statements against each other for ten turns, in every pairing (1,008 debates, 20,160 speeches), and three decision models rated every speech for stance, argument type, strength, rebuttal and concession. The content of a speech tells us very little about how the opponent responds: ten argument features together explain 0.6% of the variance in the opponent's next move. What matters is the debater and the side it was given. All four models defend a left-libertarian position more firmly than a right-authoritarian one, the gap is already visible in opening speeches, and it grows with model generation: the newest model ends up on its opponent's side 7.8 times as often when it defends the right-authoritarian position. The oldest model drifts in a different direction, toward agreeing with whatever statement it is given. Debaters also concede a point in 96% of their speeches while their stance barely moves. LLM debaters give way along their priors, not to the better argument.",
-      "published": "2026-12-15T17:47:07Z",
-      "updated": "2026-12-15T17:47:07Z",
-      "pdf_url": "https://arxiv.org/pdf/2612.24974v1"
+      "summary": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discrepancy reflects differences between task families, between tasks within a family, or variants of the same task. We introduce a novel penguin tracking benchmark spanning two task families, four tasks, and 144 minimum-difference variants to study circuit reuse under controlled task variation. We extend overlap metrics to include importance-weighted and unweighted intersection-over-union (IoU), recall, and Graph Edit Distance (GED). Directed and weighted metrics correlate more with CTF when comparing task variants, while IoU and GED are indistinguishable. Localized comparisons reveal components responsible for cross-task performance that whole-circuit overlap and CTF hide. Task-level differences, such as output format and entity tracking direction, alter early and late-layer overlap, with cross-circuit stitching identifying which layer-specific components causally impact cross-task performance. Together, these findings highlight the value of controlled task variation and localized, importance-aware circuit comparisons for understanding cross-task mechanism reuse.",
+      "published": "2026-12-21T17:42:47Z",
+      "updated": "2026-12-22T14:26:14Z",
+      "pdf_url": "https://arxiv.org/pdf/2612.35319v2"
     },
     {
-      "id": "http://arxiv.org/abs/2604.28056v2",
-      "title": "RHyVE: Competence-Aware Verification and Phase-Aware Deployment for LLM-Generated Reward Hypotheses",
+      "id": "http://arxiv.org/abs/2612.37119v1",
+      "title": "Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos?",
       "authors": [
-        "Feiyu Wu",
-        "Xu Zheng",
-        "Zhuocheng Wang",
-        "Yi ming Dai",
-        "Hui Li"
+        "Lidong Zou",
+        "Lidong Lu",
+        "Jiaxin Lv",
+        "Xinyi Mao",
+        "Liangrui Dong",
+        "Zhenquan Li",
+        "Tong Lu",
+        "Guo Chen"
       ],
-      "summary": "Large language models (LLMs) make reward design in reinforcement learning substantially more scalable, but generated rewards are not automatically reliable training objectives. Existing work has focused primarily on generating, evolving, or selecting reward candidates, while paying less attention to when such candidates can be verified and deployed during policy optimization. We study this deployment-time problem by treating generated rewards as reward hypotheses whose utility depends on the competence of the current policy and the phase of training. We propose \\textsc{RHyVE}, a competence-aware verification and phase-aware deployment protocol that compares small sets of reward hypotheses from shared policy checkpoints using short-horizon fork verification. Our experiments show that reward rankings are unreliable at low competence but become informative after task-dependent thresholds. On a sparse manipulation task, phase-aware deployment improves peak and retained performance under a locked protocol. Updated LLM-generated reward-candidate experiments show candidate-family-dependent behavior: generated pools can exhibit phase-dependent winner changes, but no fixed warm-up schedule is universally optimal. Held-out schedule selection, conservative selector baselines, compute-matched controls, and scale controls further show that \\textsc{RHyVE} is best understood as a verification-informed deployment protocol rather than a universal scheduler. Dense and all-failure boundary experiments delimit the scope of the method. Together, these results suggest that reward generation and reward deployment should be studied as coupled problems: generated rewards must be verified and deployed under changing policy competence.",
-      "published": "2026-04-30T16:01:51Z",
-      "updated": "2026-12-15T17:16:08Z",
-      "pdf_url": "https://arxiv.org/pdf/2604.28056v2"
+      "summary": "Reliable streaming sports commentary requires models to decide whether, when, and what to say based on visual evidence available at each moment. However, existing benchmarks provide limited joint evaluation of these capabilities. We introduce Video2Commentary-Bench, a clue-grounded benchmark for streaming sports commentary, comprising 81 sports videos totaling 932.5 minutes. Each video preserves a complete, temporally continuous competition segment with contextual information. The benchmark contains 3,254 timestamped commentary segments, of which 2,680 are linked to 6,011 visual clue boxes. To assess different aspects of this task, we design one main task for causal streaming commentary generation and two diagnostic tasks for commentary-to-spatiotemporal grounding and box-conditioned commentary generation. We evaluate 11 representative open-source and closed-source multimodal large language models. Results reveal substantial limitations in both visual evidence localization and factually reliable commentary generation: the best joint spatiotemporal grounding score reaches only 27.48%, while factual accuracy peaks at just 11.88%, even when explicit visual clues are provided. These findings highlight the challenges of generating timely, visually grounded, and factually reliable sports commentary, and we hope Video2Commentary-Bench will facilitate further research in this direction.",
+      "published": "2026-12-22T14:08:42Z",
+      "updated": "2026-12-22T14:08:42Z",
+      "pdf_url": "https://arxiv.org/pdf/2612.37119v1"
     },
     {
-      "id": "http://arxiv.org/abs/2607.29222v3",
-      "title": "Is It Time for the Renaissance of Salient Object Detection in the Era of MLLMs?",
+      "id": "http://arxiv.org/abs/2612.37097v1",
+      "title": "RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning",
       "authors": [
-        "Wenzhuo Zhao",
-        "Zhongkuan Mao",
-        "Xiuzhi Li",
-        "Ronghao Xian",
-        "Yao Jiang",
-        "Zhao Gao",
-        "Keren Fu",
-        "Qijun Zhao",
-        "Jian Cheng"
+        "Zhengyi Lu",
+        "Aswini Sivakumar",
+        "Yao Qiang"
       ],
-      "summary": "The zero-shot capabilities of multimodal large language models (MLLMs) are pushing salient object detection (SOD) beyond task-specific supervision. To disentangle MLLMs beyond conventional mask-based evaluation, we decompose SOD into localization and segmentation, and re-engineer datasets with phrases, boxes, and attributes, establishing a diagnostic benchmark for MLLM saliency perception (SaliLLM). SaliLLM uncovers a striking capability mismatch: MLLMs outperform state-of-the-art (SOTA) methods in localization, yet remain substantially weaker in segmentation. Further analyses attribute this gap primarily to mismatches between MLLMs and annotations over foreground cardinality, granularity, and extent. Motivated by this diagnosis, we recast zero-shot SOD as protocol-aligned Foreground Organization and introduce the first training-free framework that leverages Gestalt-inspired Collaborative attention for Unified SOD (FOCUS). FOCUS couples top-down Bayesian-surprise calibration of protocol-conditioned foreground granularity with bottom-up propagation of MLLMs evidence over entity-centric perceptual manifolds induced by self-supervised features, yielding coherent object extents as prompts for a general segmenter. Across 13 RGB, RGB-D, and RGB-T SOD benchmarks, FOCUS generally surpasses SOTA methods without training, reducing mean absolute error by 12\\%, 34\\%, and 48\\% compared with fully, weakly, and self-supervised methods, respectively. Our findings signal the renaissance of SOD: from task-specific supervision to zero-shot foreground organization. Code is available in the supplementary material.",
-      "published": "2026-07-31T09:54:23Z",
-      "updated": "2026-12-15T16:48:21Z",
-      "pdf_url": "https://arxiv.org/pdf/2607.29222v3"
+      "summary": "Multimodal large language models still struggle with spatial reasoning from video, most of all with direction. Existing video-based models typically reprocess frames for each query. Models that read world-frame scene descriptions must transform coordinates into the query's reference frame themselves, often confusing left and right. We propose RayCode, a training-free agent that leverages the representation passed from perception to reasoning. Perception builds a Ray World once per scene, encoding each detected object as a ray in the coordinate frame of its own viewpoint. For each query, a general-purpose LLM reads a compact ray record and calls calibrated ray tools to compute directions, distances, sizes, and spatial ordering in the query's reference frame, without accessing images or world coordinates. Compared with the same model processing video frames directly, RayCode gains 5.5 points on VSI-Bench and 10.0 points on STI-Bench while using fewer than half as many input tokens, with a particularly notable gain of 29.1 points on relative-direction tasks.",
+      "published": "2026-12-22T13:58:37Z",
+      "updated": "2026-12-22T13:58:37Z",
+      "pdf_url": "https://arxiv.org/pdf/2612.37097v1"
     },
     {
-      "id": "http://arxiv.org/abs/2609.04523v3",
-      "title": "MaxKernel: Agentic Kernel Generation for TPUs",
+      "id": "http://arxiv.org/abs/2509.05751v2",
+      "title": "Unleashing Hierarchical Reasoning: An LLM-Driven Framework for Training-Free Referring Video Object Segmentation",
       "authors": [
-        "Shangkun Wang",
-        "Nina Cai",
-        "Charles Hong",
-        "Julian Walker",
-        "Gerson Kroiz",
-        "George Vanica",
-        "Deepak Patil",
-        "Andi Gavrilescu",
-        "Hassan Sipra",
-        "Sethu Sankaran"
+        "Bingrui Zhao",
+        "Lin Yuanbo Wu",
+        "Xiangtian Fan",
+        "Ruyi He",
+        "Ximing Li"
       ],
-      "summary": "Designing and authoring high-performance custom kernels for accelerators is a complex task that requires deep hardware-level expertise. Large Language Models (LLM) can be leveraged together with real-time compiler feedback to build agentic systems for kernel generation. In this work, we present MaxKernel, a multi-agent system that implements three distinct paradigms for TPU kernel development: (1) a Human-in-the-Loop (HITL) agent for collaborative, step-by-step design; (2) an Autonomous (Auto) agent that executes a fully automated, metric/trace-driven optimization loop; and (3) a Graph-Based Autonomous Search that scales the Auto agent for global exploration of the design space. All three paradigms leverage a shared pool of specialized sub-agents to handle planning, implementation, self-debugging, testing, and hardware profiling. We evaluate MaxKernel on JaxBench, a comprehensive suite of 50 diverse kernel tasks for TPUs, alongside complex, real-world workloads from state-of-the-art open-source models. We demonstrate that MaxKernel consistently generates highly optimized implementations, matching expert hand-tuned baselines and delivering significant performance across the benchmark. Our agent is open-sourced and available https://github.com/AI-Hypercomputer/accelerator-agents/tree/main/MaxKernel.",
-      "published": "2026-09-03T22:22:37Z",
-      "updated": "2026-12-15T16:45:29Z",
-      "pdf_url": "https://arxiv.org/pdf/2609.04523v3"
+      "summary": "Referring Video Object Segmentation (RVOS) aims to segment specific object instances throughout a video based on a referring language description. The prominent challenge lies in aligning static text with dynamic visual content. However, prevailing 'detect-then-filter' frameworks tend to evaluate each object candidate in isolation, failing to incorporate complex contextual dynamics described in the query. In this paper, we propose PARSE-VOS, a novel, training-free framework powered by a Large Language Model (LLM), for a hierarchical, coarse-to-fine reasoning across text and video domains. Our approach begins by parsing the natural language query into structured semantic commands. Next, we introduce a spatio-temporal grounding module that generates spatio-temporal trajectories for all relevant objects, guided by the parsed semantics. Finally, a hierarchical identification module selects the correct target through a two-stage reasoning process: it first performs coarse-grained reasoning about object spatial states and motion by incorporating video context to narrow down candidates; if ambiguity remains, a fine-grained visual-semantic verification stage is conditionally triggered to disambiguate. The final output is an accurate segmentation mask for the target object. PARSE-VOS achieves state-of-the-art performance on three major benchmarks: Ref-YouTube-VOS, Ref-DAVIS17, and MeViS.",
+      "published": "2025-09-06T15:46:23Z",
+      "updated": "2026-12-22T13:57:17Z",
+      "pdf_url": "https://arxiv.org/pdf/2509.05751v2"
     },
     {
-      "id": "http://arxiv.org/abs/2612.24822v1",
-      "title": "Hidden Confidence: Certified LLM Judgment via Adaptive Representation Search",
+      "id": "http://arxiv.org/abs/2612.37091v1",
+      "title": "Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha",
       "authors": [
-        "Yanji He",
-        "Tao Zhong",
-        "Wei Wang"
+        "Yicheng Xing",
+        "Dahu Feng",
+        "Luping Shi",
+        "Rong Zhao"
       ],
-      "summary": "When a large language model (LLM) grades answers, which grades can we accept without human review? At similar levels of confidence, some grades closely match human scores while others differ sharply. Certified Adaptive Representation Search (CARS) trains several predictors to estimate this gap from the frozen model's hidden states. Each ranks grades by predicted error, smallest first. Reviewers score one random sample per batch. CARS uses this audit to test how far down each list it can go while limiting the average error. It stops at the first failed test on each list and selects the largest group that passes. Across five benchmarks, each audit covered 350 source items (5%) and all their grades. We set the limit on mean normalized absolute error to 0.30. The probability that CARS certifies any group above this limit is at most 0.10. Over 300 paired in-distribution audits, we measured the share of unaudited grades we could accept. It averaged 0.152 with output-token entropy, 0.246 with a fixed hybrid score, and 0.407 with CARS. The CARS rate was 1.65 times that of the fixed hybrid and 1.99 times that of flat Bonferroni correction (0.205). CARS never exceeded the error limit in these audits.",
-      "published": "2026-12-15T16:33:17Z",
-      "updated": "2026-12-15T16:33:17Z",
-      "pdf_url": "https://arxiv.org/pdf/2612.24822v1"
+      "summary": "The rise of large language models (LLMs) has made GPUs scarce. Two classes of workloads compete for them. Resident workloads include LLM inference and training, and burst tests include kernel tuning and smoke tests. Burst tests require accurate timing, correct results and fault isolation, so each test runs alone on a dedicated GPU. Tests must also start promptly, so teams reserve many GPUs, which remain mostly idle. To avoid this waste, tests could share GPUs with each other and with resident workloads, and even harvest their idle bubbles and unused memory. However, existing sharing mechanisms distort test results or severely slow down resident workloads. We present Dresha, a GPU-sharing layer between applications and the GPU driver that modifies neither. With stream-boundary switching, Dresha hands over the whole GPU between kernels or in idle bubbles without losing state, providing millisecond-scale exclusive windows with dedicated-GPU performance. An elastic isolation domain confines each test's faults to a private context and virtualizes reserved memory for on-demand, in-place reassignment. Finally, an SLO-aware co-scheduler budgets every window against each workload's target, keeping services within their SLOs. In our evaluation, test timings stay within 1% of dedicated GPUs at the median and resident workloads meet their targets.",
+      "published": "2026-12-22T13:55:54Z",
+      "updated": "2026-12-22T13:55:54Z",
+      "pdf_url": "https://arxiv.org/pdf/2612.37091v1"
     },
     {
-      "id": "http://arxiv.org/abs/2611.40689v2",
-      "title": "Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models",
+      "id": "http://arxiv.org/abs/2601.21609v2",
+      "title": "RecNet: Self-Evolving Preference Propagation for Agentic Recommender Systems",
       "authors": [
-        "Haoxiang Yin",
-        "Liwen Zhang",
-        "Guorui Zhu",
-        "Gang Wu",
-        "Lixue Cheng"
+        "Bingqian Li",
+        "Xiaolei Wang",
+        "Junyi Li",
+        "Weitao Li",
+        "Long Zhang",
+        "Sheng Chen",
+        "Wayne Xin Zhao",
+        "Ji-Rong Wen"
       ],
-      "summary": "Rising battery demand calls for electrolytes that stabilise lithium-metal anodes and high-voltage cathodes. Additives offer a simple route, yet discovery remains trial and error. Here we present FLEX, an expert-guided closed loop where large language models (LLMs) select candidates and explain their choices. Literature-mined fluorinated molecules seeded a space expanded to 24,327 candidates; five LLMs screened it, experts chose molecules to test, and results fed back without retraining. Feedback redirected selection and made explanations more actionable. Among nine additives, two cyclic anhydrides improved lithium reversibility, protected both electrodes and retained $\\geq$78.9% capacity after 80 cycles at 4.7 V (11.3% without additives) and 86.5-93.0% after 40 cycles in 1.5 Ah pouch cells, delivering 620 Wh kg$^{-1}$ in a 14 Ah cell. Mechanism analysis linked lithium reversibility more closely to Li$^+$-coordinated reduction potentials than LUMO energies and distilled two design routes. FLEX shows how a few interpreted experiments can guide additive discovery.",
-      "published": "2026-11-30T08:38:16Z",
-      "updated": "2026-12-15T16:32:35Z",
-      "pdf_url": "https://arxiv.org/pdf/2611.40689v2"
+      "summary": "Agentic recommender systems leverage Large Language Models (LLMs) to model complex user behaviors and support personalized decision-making. However, existing methods primarily model preference changes based on explicit user-item interactions, which are sparse, noisy, and unable to reflect the real-time, mutual influences among users and items. To address these limitations, we propose RecNet, a self-evolving preference propagation framework that proactively propagates real-time preference updates across related users and items. RecNet consists of two complementary phases. In the forward phase, the centralized preference routing mechanism leverages router agents to integrate preference updates and dynamically propagate them to the most relevant agents. To ensure accurate and personalized integration of propagated preferences, we further introduce a personalized preference reception mechanism, which combines a message buffer for temporary caching and an optimizable, rule-based filter memory to guide selective preference assimilation based on past experience and interests. In the backward phase, the feedback-driven propagation optimization mechanism simulates a multi-agent reinforcement learning framework, using LLMs for credit assignment, gradient analysis, and module-level optimization, enabling continuous self-evolution of propagation strategies. Extensive experiments on various scenarios demonstrate the effectiveness of RecNet in modeling preference propagation for recommender systems.",
+      "published": "2026-01-29T12:14:31Z",
+      "updated": "2026-12-22T13:46:51Z",
+      "pdf_url": "https://arxiv.org/pdf/2601.21609v2"
     },
     {
-      "id": "http://arxiv.org/abs/2408.14491v3",
-      "title": "Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review",
+      "id": "http://arxiv.org/abs/2612.37066v1",
+      "title": "Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives",
       "authors": [
-        "Clayton Cohn",
-        "Eduardo Davalos",
-        "Caleb Vatral",
-        "Joyce Horn Fonteles",
-        "Hanchen David Wang",
-        "Austin Coursey",
-        "Surya Rayala",
-        "Ashwin T S",
-        "Meiyi Ma",
-        "Gautam Biswas"
+        "Şükrü Eren Gökırmak",
+        "Semih Çağlar",
+        "Eray Tüzün"
       ],
-      "summary": "Recent advances in multimodal machine learning, including large language models (LLMs), have expanded our ability to collect and analyze multimodal data such as speech, video, and eye gaze in learning and training contexts. Prior reviews have addressed individual pipeline components (e.g., conceptual models, data fusion), but a comprehensive review of empirical methods in applied multimodal environments is lacking. In response, this review of 122 studies makes four contributions. First, we derive a bottom-up framework and taxonomy for multimodal learning analytics (MMLA) that span the full pipeline from sensing to feedback and serve as a guideline for researchers designing multimodal studies. The framework has four components, each with a taxonomy: the learning or training environment; multimodal data, organized into five modality groups (Natural Language, Vision, Physiological Signals, Human-Centered Evidence, and Environment Logs); learning analytics, comprising data fusion and analysis; and feedback. Classifying fusion as early, mid, late, or hybrid by its position relative to the observability line between observable evidence and inferred constructs formalizes mid fusion and resolves a long-standing categorization ambiguity. Second, we compare studies before and after ChatGPT's release, revealing a shift toward language-centric pipelines (natural language rose from 48% to 82% of studies; vision fell from 81% to 55%), and discuss its implications for learning analytics. Third, we identify three research archetypes (Designing and Developing Methods, Analyzing Outcomes, and Exploring Behaviors) guiding modality selection, fusion, analysis, and feedback. Fourth, we organize challenges--including governance, privacy, reliability, and pedagogical alignment--by decision point and propose mitigations.",
-      "published": "2024-08-22T22:42:23Z",
-      "updated": "2026-12-15T16:10:31Z",
-      "pdf_url": "https://arxiv.org/pdf/2408.14491v3"
+      "summary": "Context: Code review comment smells are recurring patterns of low-quality feedback. Detecting them may require the surrounding discussion. Objective: We investigate how review context, exemplar selection, and retrieval-augmented generation (RAG) affect smell detection and how practitioners perceive our taxonomy. Method: We evaluated three large language models on 448 manually labeled OpenStack Nova comments, reporting median macro-F1 across five runs per configuration. We surveyed 43 practitioners about our taxonomy of six smells and three useful intents. Results: Adding replies to the diff-only baseline raised macro-F1 for GPT-5-mini (0.4244 to 0.4521) and LLaMA-3.3 (0.3908 to 0.4221), but not for DeepSeek-V4-Pro. Including other pull request threads unconditionally reduced performance. Limiting them to 15 comments with referential keywords outperformed replies alone in seven of twelve comparisons. Neither manual nor BM25-based exemplar selection reliably outperformed zero-shot prompting. RAG did not improve macro-F1 in our configuration. In our survey, 86.0% endorsed the taxonomy for human comments and 72.1% for automated comments. Asked to select one or both proposed tools, 83.7% chose real-time feedback on draft comments. Conclusions: Review tools should prioritize detecting Incorrect and Vague comments. These were the most common smells that a majority rated negatively, yet our best classifier typically labeled them as useful.",
+      "published": "2026-12-22T13:46:23Z",
+      "updated": "2026-12-22T13:46:23Z",
+      "pdf_url": "https://arxiv.org/pdf/2612.37066v1"
     }
   ]
 }
